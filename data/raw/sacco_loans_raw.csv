@@ -1,0 +1,502 @@
+loan_id,application_date,member_id,member_name,member_district,loan_type,loan_amount,interest_rate,status,repayments
+101,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+102,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+103,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+104,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+105,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+106,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+107,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+108,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+109,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+110,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+111,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+112,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+113,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+114,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+115,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+116,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+117,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+118,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+119,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+120,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+121,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+122,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+123,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+124,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+125,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+126,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+127,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+128,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+129,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+130,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+131,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+132,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+133,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+134,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+135,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+136,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+137,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+138,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+139,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+140,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+141,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+142,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+143,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+144,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+145,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+146,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+147,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+148,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+149,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+150,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+151,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+152,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+153,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+154,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+155,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+156,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+157,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+158,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+159,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+160,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+161,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+162,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+163,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+164,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+165,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+166,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+167,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+168,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+169,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+170,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+171,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+172,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+173,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+174,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+175,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+176,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+177,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+178,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+179,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+180,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+181,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+182,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+183,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+184,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+185,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+186,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+187,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+188,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+189,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+190,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+191,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+192,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+193,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+194,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+195,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+196,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+197,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+198,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+199,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+200,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+201,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+202,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+203,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+204,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+205,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+206,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+207,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+208,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+209,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+210,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+211,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+212,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+213,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+214,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+215,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+216,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+217,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+218,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+219,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+220,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+221,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+222,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+223,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+224,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+225,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+226,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+227,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+228,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+229,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+230,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+231,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+232,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+233,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+234,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+235,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+236,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+237,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+238,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+239,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+240,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+241,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+242,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+243,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+244,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+245,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+246,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+247,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+248,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+249,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+250,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+251,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+252,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+253,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+254,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+255,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+256,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+257,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+258,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+259,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+260,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+261,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+262,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+263,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+264,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+265,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+266,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+267,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+268,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+269,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+270,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+271,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+272,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+273,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+274,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+275,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+276,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+277,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+278,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+279,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+280,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+281,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+282,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+283,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+284,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+285,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+286,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+287,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+288,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+289,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+290,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+291,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+292,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+293,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+294,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+295,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+296,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+297,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+298,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+299,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+300,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+301,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+302,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+303,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+304,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+305,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+306,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+307,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+308,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+309,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+310,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+311,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+312,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+313,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+314,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+315,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+316,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+317,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+318,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+319,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+320,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+321,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+322,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+323,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+324,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+325,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+326,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+327,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+328,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+329,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+330,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+331,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+332,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+333,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+334,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+335,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+336,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+337,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+338,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+339,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+340,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+341,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+342,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+343,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+344,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+345,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+346,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+347,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+348,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+349,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+350,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+351,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+352,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+353,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+354,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+355,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+356,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+357,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+358,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+359,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+360,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+361,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+362,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+363,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+364,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+365,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+366,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+367,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+368,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+369,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+370,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+371,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+372,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+373,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+374,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+375,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+376,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+377,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+378,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+379,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+380,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+381,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+382,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+383,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+384,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+385,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+386,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+387,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+388,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+389,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+390,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+391,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+392,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+393,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+394,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+395,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+396,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+397,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+398,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+399,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+400,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+401,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+402,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+403,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+404,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+405,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+406,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+407,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+408,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+409,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+410,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+411,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+412,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+413,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+414,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+415,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+416,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+417,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+418,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+419,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+420,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+421,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+422,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+423,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+424,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+425,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+426,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+427,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+428,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+429,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+430,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+431,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+432,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+433,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+434,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+435,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+436,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+437,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+438,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+439,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+440,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+441,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+442,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+443,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+444,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+445,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+446,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+447,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+448,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+449,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+450,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+451,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+452,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+453,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+454,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+455,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+456,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+457,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+458,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+459,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+460,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+461,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+462,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+463,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+464,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+465,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+466,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+467,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+468,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+469,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+470,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+471,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+472,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+473,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+474,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+475,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+476,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+477,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+478,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+479,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+480,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+481,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+482,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+483,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+484,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+485,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+486,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+487,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+488,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+489,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+490,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+491,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+492,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+493,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+494,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+495,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+496,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+497,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+498,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+499,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+500,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+501,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+502,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+503,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+504,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+505,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+506,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+507,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+508,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+509,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+510,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+511,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+512,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+513,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+514,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+515,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+516,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+517,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+518,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+519,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+520,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+521,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+522,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+523,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+524,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+525,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+526,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+527,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+528,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+529,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+530,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+531,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+532,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+533,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+534,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+535,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+536,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+537,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+538,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+539,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+540,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+541,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+542,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+543,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+544,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+545,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+546,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+547,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+548,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+549,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+550,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+551,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+552,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+553,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+554,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+555,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+556,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+557,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+558,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+559,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+560,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+561,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+562,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+563,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+564,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+565,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+566,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+567,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+568,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+569,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+570,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+571,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+572,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+573,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+574,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+575,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+576,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+577,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+578,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+579,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+580,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+581,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+582,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+583,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+584,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+585,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+586,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+587,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+588,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+589,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+590,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+591,10_01_2026,M001,Member 001,Kigali,School fees,500000,0.12,Approved,15_01_2026 :50000; 15_02_2026:50000
+592,12_01_2026,M002,Member 002,Musanze,Agriculture,800000,0.1,Approved,01_02_2026:80000
+593,15_01_2026,M003,Member 003,Kigali,Business,1000000,0.15,Pending,
+594,18_01_2026,M001,Member 001,Kigali,School fees,300000,0.12,Approved,18_02_2026:30000; 18_03_2026:30000
+595,20_01_2026,M004,Member 004,Rubavu,Housing,2000000,0.14,Rejected,
+596,22_01_2026,M005,Member 005,Kigali,Business,750000,0.15,Approved,22_02_2026:75000
+597,25_01_2026,M002,Member 002,Musanze,School fees,400000,0.12,Approved,25_02_2026:40000; 25_03_2026:40000
+598,_,M006,Member 006,Huye,Agriculture,600000,0.1,Pending,
+599,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+600,01_02_2026,M007,Member 007,Kigali,Business,900000,0.15,Approved,01_03_2026:90000
+601,,,,,,,,,
