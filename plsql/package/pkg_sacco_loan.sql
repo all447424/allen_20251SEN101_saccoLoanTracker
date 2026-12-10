@@ -8,7 +8,7 @@
 
 -- SPECIFICATION
 CREATE OR REPLACE PACKAGE pkg_sacco_loan IS
-    PROCEDURE p_register_member(p_name IN VARCHAR2, p_phone IN VARCHAR2, p_email IN VARCHAR2, p_address IN VARCHAR2);
+    PROCEDURE p_register_member(p_name IN VARCHAR2, p_national_id IN VARCHAR2, p_phone IN VARCHAR2, p_email IN VARCHAR2);
     PROCEDURE p_disburse_loan(p_member_id IN NUMBER, p_principal IN NUMBER, p_rate IN NUMBER, p_term IN NUMBER);
     PROCEDURE p_record_repayment(p_loan_id IN NUMBER, p_amount IN NUMBER, p_method IN VARCHAR2);
     PROCEDURE p_apply_penalty(p_loan_id IN NUMBER, p_reason IN VARCHAR2);
@@ -22,26 +22,24 @@ END pkg_sacco_loan;
 -- BODY
 CREATE OR REPLACE PACKAGE BODY pkg_sacco_loan IS
 
-    PROCEDURE p_register_member(p_name IN VARCHAR2, p_phone IN VARCHAR2, p_email IN VARCHAR2, p_address IN VARCHAR2) IS
+    PROCEDURE p_register_member(p_name IN VARCHAR2, p_national_id IN VARCHAR2, p_phone IN VARCHAR2, p_email IN VARCHAR2) IS
     BEGIN
-        INSERT INTO members(full_name, phone, email, address, status, join_date)
-        VALUES(p_name, p_phone, p_email, p_address, 'ACTIVE', SYSDATE);
+        INSERT INTO members(full_name, national_id, phone, email, join_date, status)
+        VALUES(p_name, p_national_id, p_phone, p_email, SYSDATE, 'ACTIVE');
         COMMIT;
     END p_register_member;
 
     PROCEDURE p_disburse_loan(p_member_id IN NUMBER, p_principal IN NUMBER, p_rate IN NUMBER, p_term IN NUMBER) IS
-        v_loan_id NUMBER;
     BEGIN
-        SELECT loan_seq.NEXTVAL INTO v_loan_id FROM dual;
-        INSERT INTO loans(loan_id, member_id, principal, interest_rate, term_months, balance, status, disbursement_date)
-        VALUES(v_loan_id, p_member_id, p_principal, p_rate, p_term, p_principal, 'ACTIVE', SYSDATE);
+        INSERT INTO loans(member_id, principal, interest_rate, term_months, loan_date, due_date, balance, status)
+        VALUES(p_member_id, p_principal, p_rate, p_term, SYSDATE, ADD_MONTHS(SYSDATE, p_term), p_principal, 'ACTIVE');
         COMMIT;
     END p_disburse_loan;
 
     PROCEDURE p_record_repayment(p_loan_id IN NUMBER, p_amount IN NUMBER, p_method IN VARCHAR2) IS
     BEGIN
         UPDATE loans SET balance = balance - p_amount WHERE loan_id = p_loan_id;
-        INSERT INTO repayments(loan_id, amount, payment_date, payment_method)
+        INSERT INTO repayments(loan_id, amount, payment_date, payment_mode)
         VALUES(p_loan_id, p_amount, SYSDATE, p_method);
         COMMIT;
     END p_record_repayment;
