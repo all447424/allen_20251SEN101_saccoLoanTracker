@@ -1,46 +1,60 @@
-# SACCO Loan Tracker
+\# SACCO LOAN Tracker
 
-**Student:** Allen - 20251SEN101  
-**Database:** Oracle (PDB)  
-**Project:** Track members, loans and repayments for a SACCO
+\*\*Name:\*\* GUMIRA Allen
 
-## What This Project Does
-- Stores members by district
-- Stores different loan types (School Fees, Business, Agriculture)
-- Records loans taken by members
-- Records repayments for each loan
-- Calculates total repaid and remaining balance per loan
+\*\*Student ID:\*\* 20251SEN101
 
-## Database Design
-- **ERD:** `doc/design/erd.drawio.png` and `erd.drawio`
-- **Data Dictionary:** `doc/design/data_dictionary_updated.md`
-- **Normalization:** `doc/design/normalization.md`
+\*\*Group:\*\* C
 
-## How To Run (Oracle)
+\*\*Project:\*\* SACCO LOAN Tracker
 
-Run the files in this order:
+\*\*Database:\*\* Oracle 21c XE - PDB: AL\_PDB\_20251SEN101
 
-1. `db/01_create_pdb.sql` - Create PDB
-2. `db/02_tablespaces.sql` - Create tablespaces
-3. `db/03_users_roles.sql` - Create users and roles
-4. `db/schema.sql` - Create 5 tables (DISTRICT, MEMBER, LOAN_TYPE, LOAN, REPAYMENT)
-5. `db/05_seed_data.sql` - Insert sample data
-6. `db/06_queries.sql` - Run test queries
+\*\*User:\*\* AL\_20251SEN101
 
-## Tables
-| Table | Description |
-| --- | --- |
-| DISTRICT | Where members live |
-| MEMBER | SACCO members |
-| LOAN_TYPE | Type of loan |
-| LOAN | Loans taken by members |
-| REPAYMENT | Payments made for a loan |
 
-## Example Queries
-- All members with district
-- All loans with member and loan type
-- Total repaid and balance remaining per loan
-- Pending loans only
-- Total loans per district
 
-See `db/06_queries.sql` for all queries.
+\## 1. Problem
+
+SACCO members need a secure system to track loans, repayments and transactions. Manual tracking causes errors, fraud and lost records.
+
+
+
+\## 2. Data Source
+
+\- Real SACCO loan operations: members, loans, repayments, transactions
+
+\- Tables: members, loans, bank\_transactions, audit\_log
+
+
+
+\## 3. Business Process
+
+1\. Member registers -> 2. Applies for loan -> 3. Loan approved -> 4. Disbursement -> 5. Repayment -> 6. Audit log records every action
+
+
+
+\## 4. ERD / Design
+
+\- members (member\_id PK) 1 - \* loans
+
+\- loans (loan\_id PK) 1 - \* repayments
+
+\- bank\_transactions (transaction\_id PK) -> audit\_log
+
+\- audit\_log (log\_id PK, user\_name, action\_date, table\_name, operation, result)
+
+
+
+\## 5. How to Run
+
+```sql
+
+\-- Connect
+
+CONNECT AL\_20251SEN101/your\_password@localhost:1521/AL\_PDB\_20251SEN101
+
+\-- Run scripts in phase order 1 to 7
+
+@phase7/security.sql
+
