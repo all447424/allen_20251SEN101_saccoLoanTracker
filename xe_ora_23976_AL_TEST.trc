@@ -1,0 +1,54 @@
+Trace file C:\APP\RPC\PRODUCT\21C\diag\rdbms\xe\xe\trace\xe_ora_23976_AL_TEST.trc
+Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0
+Build label:    RDBMS_21.3.0.0.0_WINDOWS.X64_210927
+Windows NT Version V10.0  OS Build 26300
+ORACLE_HOME = C:\app\RPC\product\21c\dbhomeXE
+Node name           : DESKTOP-1B059GB
+CPU                 : 8 - type 86644 physical cores
+Process Affinity    : 0x0000000000000000
+Memory (Avail/Total): Ph:1334M/8006M, Ph+PgF:5750M/18758M 
+Instance name: xe
+Redo thread mounted by this instance: 1
+Oracle process number: 59
+Windows thread id: 23976, image: ORACLE.EXE (SHAD)
+
+
+*** 2026-12-10T21:09:01.070836+02:00 (AL_PDB_20251SEN101(4))
+*** SESSION ID:(381.50915) 2026-12-10T21:09:01.070836+02:00
+*** CLIENT ID:() 2026-12-10T21:09:01.070836+02:00
+*** SERVICE NAME:(al_pdb_20251sen101) 2026-12-10T21:09:01.070836+02:00
+*** MODULE NAME:(SQL*Plus) 2026-12-10T21:09:01.070836+02:00
+*** ACTION NAME:() 2026-12-10T21:09:01.070836+02:00
+*** CLIENT DRIVER:(SQL*PLUS) 2026-12-10T21:09:01.070836+02:00
+*** CONTAINER ID:(4) 2026-12-10T21:09:01.070836+02:00
+*** CLIENT IP:(127.0.0.1) 2026-12-10T21:09:01.070836+02:00
+*** CONNECTION ID:(r69DnEoYTC23q6qzx8IhUQ==) 2026-12-10T21:09:01.070836+02:00
+ 
+
+*** TRACE CONTINUED FROM FILE C:\APP\RPC\PRODUCT\21C\diag\rdbms\xe\xe\trace\xe_ora_23976.trc ***
+
+CLOSE #3156884960016:c=0,e=6,dep=0,type=1,tim=568123255727
+=====================
+PARSE ERROR #3156884958624:len=90 dep=0 uid=116 oct=2 lid=116 tim=568123262922 err=942
+INSERT INTO bank_transactions (transaction_id, account_id, amount) VALUES (1, 101, 60000)
+CLOSE #3156884958624:c=0,e=18,dep=0,type=0,tim=568123266296
+=====================
+PARSING IN CURSOR #3156884958624 len=23 dep=0 uid=116 oct=3 lid=116 tim=568123266956 hv=11917415 ad='7ffc09448a10' sqlid='1b7nhaw0bbq37'
+SELECT * FROM audit_log
+END OF STMT
+PARSE #3156884958624:c=0,e=405,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=3473641858,tim=568123266956
+EXEC #3156884958624:c=0,e=97,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=3473641858,tim=568123267215
+FETCH #3156884958624:c=0,e=643,p=0,cr=7,cu=0,mis=0,r=1,dep=0,og=1,plh=3473641858,tim=568123268052
+FETCH #3156884958624:c=0,e=24,p=0,cr=1,cu=0,mis=0,r=2,dep=0,og=1,plh=3473641858,tim=568123268677
+STAT #3156884958624 id=1 cnt=3 pid=0 pos=1 obj=76340 op='TABLE ACCESS FULL AUDIT_LOG (cr=8 pr=0 pw=0 str=1 time=638 us cost=3 size=726 card=3)'
+CLOSE #3156884958624:c=0,e=25,dep=0,type=0,tim=568123271844
+=====================
+PARSING IN CURSOR #3156884958624 len=33 dep=0 uid=116 oct=42 lid=116 tim=568123271960 hv=3454464356 ad='0' sqlid='dbmdavb6ydwb4'
+ALTER SESSION SET SQL_TRACE=FALSE
+END OF STMT
+PARSE #3156884958624:c=0,e=35,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=0,plh=0,tim=568123271960
+EXEC #3156884958624:c=0,e=64,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=0,plh=0,tim=568123272105
+
+*** 2026-12-10T21:09:22.455705+02:00 (CDB$ROOT(1))
+ksmddg: DGA destroyed
